@@ -1,0 +1,647 @@
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\appsettings.json
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\SchoolHub.staticwebassets.runtime.json
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\SchoolHub.staticwebassets.endpoints.json
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\SchoolHub.exe
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\SchoolHub.deps.json
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\SchoolHub.runtimeconfig.json
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\SchoolHub.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\SchoolHub.pdb
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\Humanizer.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\Microsoft.Data.Sqlite.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\Mono.TextTemplating.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\SQLitePCLRaw.core.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\System.CodeDom.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\System.Composition.Convention.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\System.Composition.Hosting.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\System.Composition.Runtime.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\System.Composition.TypedParts.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\SchoolHub.csproj.AssemblyReference.cache
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\SchoolHub.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\SchoolHub.AssemblyInfoInputs.cache
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\SchoolHub.AssemblyInfo.cs
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\SchoolHub.csproj.CoreCompileInputs.cache
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\SchoolHub.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\SchoolHub.RazorAssemblyInfo.cache
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\SchoolHub.RazorAssemblyInfo.cs
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\SchoolHub.sourcelink.json
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\scopedcss\bundle\SchoolHub.styles.css
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\scopedcss\projectbundle\SchoolHub.bundle.scp.css
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\gj2zsgbzbp-{0}-b9sayid5wm-b9sayid5wm.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\9ddmuuuok5-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\rxjq5s9nmi-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\2u5h3fg4qc-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\tsvzxiu42n-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\hn58hej10e-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\l8ju6bsrex-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\zdhjzkw2co-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\b7hrr87wsq-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\77nxqim420-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\lom2fy7a2a-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\7vhxemjapu-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\k84rh4hg7e-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\gmlmo30jjs-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\zw3tr42dfq-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\xp8ekz0xgv-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\u7ei8p3pmh-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\3nmzgg89ki-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\6ji72sriez-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\cbe5mqtxg0-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\u3wyi0mof2-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\6tis6dysai-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\zr30wao0c1-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\9w5gx6tu77-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\purarv4eze-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\db8xhg8hsi-{0}-06098lyss8-06098lyss8.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\asfw554yw7-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\j36jyr3wc3-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\imtcno1cdy-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\uosa8kvhw5-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\v9xf8v6nsi-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\ah7naambx5-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\t2obpdbqke-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\oohnoynzo2-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\cs9lu4rxx4-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\m754hi100g-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\dw22x34ctq-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\ohjtmuvrym-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\lbqqm1g0f4-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\2dr4s5emyw-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\rb860r6owk-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\5omcewf8qo-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\fxdlrnh6lf-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\mnsipfdetk-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\5icd05o8he-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\o84qe3pe77-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\ekz9yrkitl-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\92gohmbr7r-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\tfelr552zx-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\3fk5631lkw-{0}-356vix0kms-356vix0kms.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\vd4a3tznic-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\5ovial9991-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\dsl39s1nrh-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\zh7cphn2r2-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\3ko8y7q9fc-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\1ipximb8x7-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\mxba7oqjsp-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\00x8klv1l0-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\q1zh38j9pb-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\m4ladowujn-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\0pyfg09whz-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\1az9sut1qk-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\83zwk0rhjj-{0}-gg900k07fy-gg900k07fy.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\jbf6fcu6lr-{0}-gg900k07fy-gg900k07fy.gz
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\SchoolHub.csproj.Up2Date
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\SchoolHub.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\refint\SchoolHub.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\SchoolHub.pdb
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\SchoolHub.genruntimeconfig.cache
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\obj\Debug\net10.0\ref\SchoolHub.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\SQLitePCLRaw.batteries_v2.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\browser-wasm\nativeassets\net9.0\e_sqlite3.a
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\linux-arm\native\libe_sqlite3.so
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\linux-arm64\native\libe_sqlite3.so
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\linux-armel\native\libe_sqlite3.so
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\linux-mips64\native\libe_sqlite3.so
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\linux-musl-riscv64\native\libe_sqlite3.so
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\linux-musl-s390x\native\libe_sqlite3.so
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\linux-riscv64\native\libe_sqlite3.so
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\linux-s390x\native\libe_sqlite3.so
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\linux-x64\native\libe_sqlite3.so
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\linux-x86\native\libe_sqlite3.so
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\win-arm\native\e_sqlite3.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\win-arm64\native\e_sqlite3.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\win-x64\native\e_sqlite3.dll
+C:\Users\Dolya\Desktop\Project VS\TaskManagerProject\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\win-x86\native\e_sqlite3.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\appsettings.json
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\SchoolHub.staticwebassets.runtime.json
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\SchoolHub.staticwebassets.endpoints.json
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\SchoolHub.exe
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\SchoolHub.deps.json
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\SchoolHub.runtimeconfig.json
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\SchoolHub.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\SchoolHub.pdb
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\Humanizer.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\Microsoft.Data.Sqlite.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\Mono.TextTemplating.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\SQLitePCLRaw.batteries_v2.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\SQLitePCLRaw.core.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\System.CodeDom.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\System.Composition.Convention.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\System.Composition.Hosting.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\System.Composition.Runtime.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\System.Composition.TypedParts.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\browser-wasm\nativeassets\net9.0\e_sqlite3.a
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\linux-arm\native\libe_sqlite3.so
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\linux-arm64\native\libe_sqlite3.so
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\linux-armel\native\libe_sqlite3.so
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\linux-mips64\native\libe_sqlite3.so
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\linux-musl-riscv64\native\libe_sqlite3.so
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\linux-musl-s390x\native\libe_sqlite3.so
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\linux-riscv64\native\libe_sqlite3.so
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\linux-s390x\native\libe_sqlite3.so
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\linux-x64\native\libe_sqlite3.so
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\linux-x86\native\libe_sqlite3.so
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\win-arm\native\e_sqlite3.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\win-arm64\native\e_sqlite3.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\win-x64\native\e_sqlite3.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\win-x86\native\e_sqlite3.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\SchoolHub.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\SchoolHub.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\SchoolHub.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\SchoolHub.AssemblyInfo.cs
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\SchoolHub.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\SchoolHub.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\SchoolHub.RazorAssemblyInfo.cache
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\SchoolHub.RazorAssemblyInfo.cs
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\scopedcss\bundle\SchoolHub.styles.css
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\scopedcss\projectbundle\SchoolHub.bundle.scp.css
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\gj2zsgbzbp-{0}-b9sayid5wm-b9sayid5wm.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\9ddmuuuok5-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\2u5h3fg4qc-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\tsvzxiu42n-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\hn58hej10e-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\l8ju6bsrex-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\zdhjzkw2co-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\b7hrr87wsq-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\77nxqim420-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\lom2fy7a2a-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\7vhxemjapu-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\k84rh4hg7e-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\gmlmo30jjs-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\zw3tr42dfq-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\xp8ekz0xgv-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\u7ei8p3pmh-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\3nmzgg89ki-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\6ji72sriez-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\cbe5mqtxg0-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\u3wyi0mof2-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\6tis6dysai-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\zr30wao0c1-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\9w5gx6tu77-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\purarv4eze-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\db8xhg8hsi-{0}-06098lyss8-06098lyss8.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\asfw554yw7-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\j36jyr3wc3-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\imtcno1cdy-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\uosa8kvhw5-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\v9xf8v6nsi-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\ah7naambx5-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\t2obpdbqke-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\oohnoynzo2-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\cs9lu4rxx4-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\m754hi100g-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\dw22x34ctq-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\ohjtmuvrym-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\lbqqm1g0f4-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\2dr4s5emyw-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\rb860r6owk-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\5omcewf8qo-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\fxdlrnh6lf-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\mnsipfdetk-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\5icd05o8he-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\o84qe3pe77-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\ekz9yrkitl-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\92gohmbr7r-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\tfelr552zx-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\3fk5631lkw-{0}-356vix0kms-356vix0kms.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\vd4a3tznic-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\5ovial9991-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\dsl39s1nrh-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\zh7cphn2r2-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\3ko8y7q9fc-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\1ipximb8x7-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\mxba7oqjsp-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\00x8klv1l0-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\q1zh38j9pb-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\m4ladowujn-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\0pyfg09whz-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\1az9sut1qk-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\83zwk0rhjj-{0}-gg900k07fy-gg900k07fy.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\jbf6fcu6lr-{0}-gg900k07fy-gg900k07fy.gz
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\SchoolHub.csproj.Up2Date
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\SchoolHub.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\refint\SchoolHub.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\SchoolHub.pdb
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\SchoolHub.genruntimeconfig.cache
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\ref\SchoolHub.dll
+C:\Users\User\Desktop\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\rxjq5s9nmi-{0}-xp3x2n5kfn-xp3x2n5kfn.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\appsettings.json
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\SchoolHub.staticwebassets.endpoints.json
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\SchoolHub.staticwebassets.runtime.json
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\SchoolHub.exe
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\SchoolHub.deps.json
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\SchoolHub.runtimeconfig.json
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\SchoolHub.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\SchoolHub.pdb
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\Humanizer.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\Microsoft.Data.Sqlite.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\Mono.TextTemplating.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\SQLitePCLRaw.batteries_v2.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\SQLitePCLRaw.core.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\System.CodeDom.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\System.Composition.Convention.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\System.Composition.Hosting.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\System.Composition.Runtime.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\System.Composition.TypedParts.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\browser-wasm\nativeassets\net9.0\e_sqlite3.a
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\linux-arm\native\libe_sqlite3.so
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\linux-arm64\native\libe_sqlite3.so
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\linux-armel\native\libe_sqlite3.so
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\linux-mips64\native\libe_sqlite3.so
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\linux-musl-riscv64\native\libe_sqlite3.so
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\linux-musl-s390x\native\libe_sqlite3.so
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\linux-riscv64\native\libe_sqlite3.so
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\linux-s390x\native\libe_sqlite3.so
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\linux-x64\native\libe_sqlite3.so
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\linux-x86\native\libe_sqlite3.so
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\win-arm\native\e_sqlite3.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\win-arm64\native\e_sqlite3.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\win-x64\native\e_sqlite3.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\bin\Debug\net10.0\runtimes\win-x86\native\e_sqlite3.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\SchoolHub.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\SchoolHub.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\SchoolHub.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\SchoolHub.AssemblyInfo.cs
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\SchoolHub.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\SchoolHub.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\SchoolHub.RazorAssemblyInfo.cache
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\SchoolHub.RazorAssemblyInfo.cs
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\SchoolHub.sourcelink.json
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\scopedcss\bundle\SchoolHub.styles.css
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\scopedcss\projectbundle\SchoolHub.bundle.scp.css
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\gj2zsgbzbp-{0}-b9sayid5wm-b9sayid5wm.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\9ddmuuuok5-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\rxjq5s9nmi-{0}-xp3x2n5kfn-xp3x2n5kfn.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\2u5h3fg4qc-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\tsvzxiu42n-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\hn58hej10e-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\l8ju6bsrex-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\zdhjzkw2co-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\b7hrr87wsq-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\77nxqim420-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\lom2fy7a2a-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\7vhxemjapu-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\k84rh4hg7e-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\gmlmo30jjs-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\zw3tr42dfq-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\xp8ekz0xgv-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\u7ei8p3pmh-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\3nmzgg89ki-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\6ji72sriez-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\cbe5mqtxg0-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\u3wyi0mof2-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\6tis6dysai-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\zr30wao0c1-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\9w5gx6tu77-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\purarv4eze-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\db8xhg8hsi-{0}-06098lyss8-06098lyss8.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\asfw554yw7-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\j36jyr3wc3-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\imtcno1cdy-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\uosa8kvhw5-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\v9xf8v6nsi-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\ah7naambx5-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\t2obpdbqke-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\oohnoynzo2-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\cs9lu4rxx4-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\m754hi100g-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\dw22x34ctq-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\ohjtmuvrym-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\lbqqm1g0f4-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\2dr4s5emyw-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\rb860r6owk-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\5omcewf8qo-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\fxdlrnh6lf-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\mnsipfdetk-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\5icd05o8he-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\o84qe3pe77-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\ekz9yrkitl-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\92gohmbr7r-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\tfelr552zx-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\3fk5631lkw-{0}-356vix0kms-356vix0kms.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\vd4a3tznic-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\5ovial9991-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\dsl39s1nrh-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\zh7cphn2r2-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\3ko8y7q9fc-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\1ipximb8x7-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\mxba7oqjsp-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\00x8klv1l0-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\q1zh38j9pb-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\m4ladowujn-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\0pyfg09whz-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\1az9sut1qk-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\83zwk0rhjj-{0}-gg900k07fy-gg900k07fy.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\jbf6fcu6lr-{0}-gg900k07fy-gg900k07fy.gz
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\SchoolHub.csproj.Up2Date
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\SchoolHub.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\refint\SchoolHub.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\SchoolHub.pdb
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\SchoolHub.genruntimeconfig.cache
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\ref\SchoolHub.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
