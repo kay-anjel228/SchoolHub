@@ -571,7 +571,6 @@ C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\
 C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\scopedcss\projectbundle\SchoolHub.bundle.scp.css
 C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\gj2zsgbzbp-{0}-b9sayid5wm-b9sayid5wm.gz
 C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\9ddmuuuok5-{0}-61n19gt1b8-61n19gt1b8.gz
-C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\rxjq5s9nmi-{0}-xp3x2n5kfn-xp3x2n5kfn.gz
 C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\2u5h3fg4qc-{0}-bqjiyaj88i-bqjiyaj88i.gz
 C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\tsvzxiu42n-{0}-c2jlpeoesf-c2jlpeoesf.gz
 C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\hn58hej10e-{0}-erw9l3u2r3-erw9l3u2r3.gz
@@ -644,4 +643,5 @@ C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\
 C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\SchoolHub.pdb
 C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\SchoolHub.genruntimeconfig.cache
 C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\ref\SchoolHub.dll
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\compressed\rxjq5s9nmi-{0}-mx5o1oa7i2-mx5o1oa7i2.gz
 C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt

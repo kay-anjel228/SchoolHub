@@ -63,6 +63,7 @@ wwwroot\lib\jquery\dist\jquery.slim.min.map
 wwwroot\lib\jquery\LICENSE.txt
 C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\wwwroot\css\site.css
 C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\wwwroot\favicon.ico
+C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\wwwroot\js\site.js
 C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
 C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
 C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
@@ -122,4 +123,3 @@ C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\
 C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\wwwroot\lib\jquery\dist\jquery.slim.min.js
 C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\wwwroot\lib\jquery\dist\jquery.slim.min.map
 C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\wwwroot\lib\jquery\LICENSE.txt
-C:\Users\User\Desktop\Новая папка\asd\Новая папка\SchoolHub\SchoolHub\wwwroot\js\site.js
