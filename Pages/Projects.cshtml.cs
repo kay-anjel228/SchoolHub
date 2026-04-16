@@ -20,7 +20,19 @@ namespace SchoolHub.Pages
         [BindProperty]
         public string Category { get; set; } = string.Empty;
         public List<Project> Projects { get; set; } = new();
+        public int TotalProjectsCount { get; set; }
         public string Message { get; set; } = string.Empty;
+        public List<string> Categories { get; set; } = new()
+        {
+            "Программирование",
+            "Робототехника",
+            "Игры",
+            "Сайт",
+            "Мобильные приложения",
+            "Дизайн",
+            "Другое"
+        };
+
         public IActionResult OnGet()
         {
             var userId = HttpContext.Session.GetInt32("UserId");
@@ -55,6 +67,7 @@ namespace SchoolHub.Pages
                 Title = Title,
                 Description = Description,
                 Category = Category,
+                CreatedAt = DateTime.Now,
                 AuthorId = userId.Value
             };
 
@@ -65,9 +78,12 @@ namespace SchoolHub.Pages
         }
         private void LoadProjects()
         {
-            Projects = _context.Projects.Include(p => p.Author)
-                .OrderByDescending(p => p.Id)
+            Projects = _context.Projects
+                .Include(p => p.Author)
+                .OrderByDescending(p => p.CreatedAt)
+                .ThenByDescending(p => p.Id)
                 .ToList();
+            TotalProjectsCount = Projects.Count;
         }
     }
 }
