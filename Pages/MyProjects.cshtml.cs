@@ -4,7 +4,7 @@ using Microsoft.EntityFrameworkCore;
 using SchoolHub.Data;
 using SchoolHub.Models;
 
-namespace SchoolHub.Pages.Shared
+namespace SchoolHub.Pages
 {
     public class MyProjectsModel : PageModel
     {
@@ -30,7 +30,7 @@ namespace SchoolHub.Pages.Shared
             return Page();
         }
 
-        public IActionResult OnPostDelete(int id)
+        public IActionResult OnPostDelete(int itemid)
         {
             var userId = HttpContext.Session.GetInt32("UserId");
 
@@ -39,7 +39,7 @@ namespace SchoolHub.Pages.Shared
                 return RedirectToPage("/Index");
             }
 
-            var project = _context.Projects.FirstOrDefault(p => p.Id == id);
+            var project = _context.Projects.FirstOrDefault(p => p.Id == itemid);
             if (project == null)
             {
                 return RedirectToPage("/Index");
@@ -67,7 +67,6 @@ namespace SchoolHub.Pages.Shared
             }
 
             Projects = _context.Projects
-                .Include(p => p.AuthorId)
                 .Where(p => p.AuthorId == userId)
                 .OrderByDescending(p => p.CreatedAt)
                 .ThenByDescending(p => p.Id)

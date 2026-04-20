@@ -19,6 +19,7 @@ namespace SchoolHub.Pages
         public string Description { get; set; } = string.Empty;
         [BindProperty]
         public string Category { get; set; } = string.Empty;
+        public string Status { get; set; } = "Идея";
         public List<Project> Projects { get; set; } = new();
         public int TotalProjectsCount { get; set; }
         public string Message { get; set; } = string.Empty;
@@ -33,8 +34,15 @@ namespace SchoolHub.Pages
             "Другое"
         };
 
-        public IActionResult OnGet()
+        public List<string> Statuses { get; } = new()
         {
+        "Идея",
+        "В разработке",
+        "Завершён"
+        };
+        
+        public IActionResult OnGet()
+        { 
             var userId = HttpContext.Session.GetInt32("UserId");
             if (userId == null)
             {
@@ -54,7 +62,9 @@ namespace SchoolHub.Pages
             }
 
             if (string.IsNullOrEmpty(Title) ||
-                string.IsNullOrEmpty(Description) || string.IsNullOrEmpty(Category))
+                string.IsNullOrEmpty(Description) ||
+                string.IsNullOrEmpty(Category) ||
+                string.IsNullOrEmpty(Status))
 
             {
                 Message = "Заполните все поля";

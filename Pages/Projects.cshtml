@@ -46,6 +46,16 @@
 					</select>
 				</div>
 
+				<div class="mb-3">
+					<label class="form-label">Статус</label>
+					<select asp-for="Status" class="form-select">
+						@foreach (var status in Model.Statuses)
+						{
+							<option value="@status">@status</option>
+						}
+					</select>
+				</div>
+
 				<button type="submit" class="btn btn-success">
 					Добавить проект
 				</button>
@@ -73,15 +83,26 @@
 
 							<p class="mb-2">
 								<span class="badge bg-primary">@project.Category</span>
+								<span class="badge bg-secondary">@project.Status</span>
 							</p>
 
 							<p class="card-text">@project.Description</p>
 						</div>
 
 						<div class="card-footer">
-							<small class="text-muted">
+
+							<small class="d-block text-muted">
 								Автор: @project.Author?.Name
 							</small>
+
+							<small class="d-block text-muted mb-2">
+								Дата создания: @project.CreatedAt.ToString("dd.MM.yyyy HH:mm")
+							</small>
+
+							<a asp-page="/ProjectDetails" asp-route-id="@project.Id"
+							class="btn btn-outline-primary btn-sm">
+								Открыть
+							</a>
 						</div>
 					</div>
 				</div>

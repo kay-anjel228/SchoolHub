@@ -1,5 +1,5 @@
 ﻿@page
-@model SchoolHub.Pages.Shared.MyProjectsModel
+@model SchoolHub.Pages.MyProjectsModel
 @{
 	ViewData["Title"] = "Мои проекты";
 }
@@ -43,6 +43,17 @@
 							<small class="d-block text-muted mb-2">
 								Дата создания @project.CreatedAt.ToString("dd.MM.yyyy HH:mm")
 							</small>
+
+							<div class="d-flex gap-2">
+
+								<a asp-page="/ProjectDetails" asp-route-id="@project.Id" class="btn btn-outline-primary btn-sm">
+									Открыть
+								</a>
+
+								<a asp-page="/EditProjectModel" asp-route-id="@project.Id" class="btn btn-warning btn-sm">
+									Редактировать
+								</a>
+							</div>
 
 							<form method="post" asp-page-handler="Delete" asp-route-itemid="@project.Id">
 								<button type="submit" class="btn btn-danger btn-sm">
